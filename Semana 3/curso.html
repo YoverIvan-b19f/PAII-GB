@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Curso de Desarrollo Web</title>
+    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+</head>
+
+<body>
+    <header class="bg-dark text-white py-4">
+        <div class="container ">
+            <h1 class="display-5">Programación Web II</h1>
+            <p class="lead">Aprende a desarrollar aplicaciones web usando html css y javascript</p>
+            <small class="text-warning" style="font-size: 15px;">Lanzamiento 2027</small>
+        </div>
+    </header>
+
+    <main class="container my-4">
+        <div class="alert alert-success d-flex justify-content-between align-items-center" role="alert">
+            <strong>Inscripciones abiertas</strong>
+            <span class="text-dark">Edición limitada</span>
+        </div>
+        
+        <h2>Modulos del Curso</h2>
+        <section class="row g-3">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <span class="badge text-bg-primary mb-2">Semana 01</span>
+                        <h3 class="card-title">HTML5</h3>
+                        <p class="card-text">Estuctura correcta usando header, main, section, article, footer.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <span class="badge text-bg-success mb-2">Semana 02</span>
+                        <h3 class="card-title">CSS</h3>
+                        <p class="card-text">Diseño responsivo con css3.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <span class="badge text-bg-warning mb-2">Semana 03</span>
+                        <h3 class="card-title">Bootstrap 5</h3>
+                        <p class="card-text">Maquetación de sitios web responsivos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-4">
+            <h2>Horarios disponibles</h2>
+            <div class="border rounded-3 overflow-auto ">
+                <table class="table table-striped mb-0">
+                    <thead>
+                        <tr class="table-dark">
+                            <th scope="col">Grupos</th>
+                            <th scope="col">Día</th>
+                            <th scope="col">Horario</th>
+                            <th scope="col">Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Grupo A</th>
+                            <td>Lunes</td>
+                            <td>10:00 AM - 1:00 PM</td>
+                            <td><span class="badge text-bg-success">Disponible</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Grupo B</th>
+                            <td>Martes</td>
+                            <td>7:00 AM - 10:00 AM</td>
+                            <td><span class="badge text-bg-warning">Ultimos 2 cupos</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Grupo C</th>
+                            <td>Viernes</td>
+                            <td> 5:00 PM - 8:00 PM</td>
+                            <td><span class="badge text-bg-danger">Agotado</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <button type="button" class="btn btn-primary mt-4" data-bs-toggle="modal"
+            data-bs-target="#registermodal">Inscribirme ahora!</button>
+
+    </main>
+
+    <footer class="bg-dark card-footer mb-0 text-center py-3 text-white">
+        <div class="container">
+            <h3>Programación Aplicada II</h3>
+            <span> &copy; 2027 Programación Web II. Todos los derechos reservados.</span>
+        </div>
+    </footer>
+
+
+    <!-- Modal -->
+    <div class="modal fade" id="registermodal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Registro</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    Gracias por tu interes, te contactaremos.
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="bootstrap-5.3.9-dist/js/bootstrap.min.js"></script>
+
+</body>
+
+</html>
