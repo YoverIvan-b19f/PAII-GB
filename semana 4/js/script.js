@@ -42,5 +42,24 @@ console.log(textoA+textoB);
 console.log(textoB+1);
 console.log(textoA+BLANCO+textoB);
 
-var nombreIngresado=prompt("Ingrese su nombre");
-console.log(nombreIngresado);
+
+function saludar(nombre, apellido, seriefavorita){
+    alert("Hola "+nombre+" "+apellido+" tu serie favorita es "+seriefavorita);
+}
+
+//saludar("Yover", "Bazan", "Breaking Bad");
+//saludar("Juan", "Perez", "The Office");
+
+function sumar(numero1, numero2){
+    return numero1+numero2;
+}
+
+let a=5;
+let b=10;
+console.log("La suma es :" + sumar(a, b));
+
+function longitudnombre(nombre){
+    return nombre.length;
+}
+console.log("Longitud del nombre es: "+longitudnombre(nombre));
+
