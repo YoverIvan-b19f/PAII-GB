@@ -17,7 +17,6 @@ ctx.fill();
 ctx.strokeStyle = 'blue';
 ctx.stroke();
 
-
 ctx.beginPath();
 ctx.arc(307, 214, 77, 0, 2 * Math.PI);
 ctx.fillStyle = 'red';
